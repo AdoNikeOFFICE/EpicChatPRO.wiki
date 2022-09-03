@@ -19,7 +19,7 @@ If player is not logged, his message won't be sent to the chat.
 
 > DiscordSRV
 
-This plugin is supported, see "Discord" section in the settings.yml, there is a comment for this specific plugin!
+See <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Discord" target="_blank">Discord</a>.
 
 ## Server Distribution
 
