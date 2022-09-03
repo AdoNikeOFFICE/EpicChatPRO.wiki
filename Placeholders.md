@@ -19,19 +19,35 @@ Pay attention for the specific Placeholder sections, example for Player you need
 ## Built-in Placeholders
 
 > {player_name}
+
 > {server_name}
+
 > {nms_version}
+
 > {timestamp} - Date and Time in DD.MM.YYYY HH.MM.SS format
+
 > {timestamp_short} - Date and Time in DD.MM.YYYY HH.MM format
+
 > {world} - World that player is in.
+
 > {health} - Health of the player.
+
 > {location} - Location of the player.
+
 > {x} - X coordinate of the player.
+
 > {y} - Y coordinate of the player.
+
 > {z} - Z coordinate of the player.
+
 > {tab_name} - Name of the player in the tab.
+
 > {display_name} - Display name of the player.
+
 > {ip_address} - Player IP Address.
+
 > {country_code} - The country code of the player country.
+
 > {country_name} - The country name of the player country.
+
 > {region_name} - The region name of the player country.
