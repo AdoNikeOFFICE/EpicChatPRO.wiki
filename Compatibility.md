@@ -11,7 +11,7 @@
 
 > LiteBans
 
-If player is muted, his message won't be sent to the chat. Exact message is too sent, if players is muted by our plugin.
+If player is muted, his message won't be sent to the chat. Exact message is too sent, if player is muted by our plugin.
 
 > AuthMe
 
