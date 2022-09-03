@@ -12,6 +12,7 @@ Placeholders can be found here
 > https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders
 
 ![image](https://user-images.githubusercontent.com/65062119/188271350-0f098a82-4876-419f-a1d7-289474efff31.png)
+
 Pay attention for the specific Placeholder sections, example for Player you need to execute the command to replace the Player placeholders.
 (+ /papi reload)
 
