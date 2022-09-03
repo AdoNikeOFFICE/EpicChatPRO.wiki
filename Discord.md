@@ -12,20 +12,20 @@
 
 ![image](https://user-images.githubusercontent.com/65062119/178161840-e86b292f-4b2b-4f5d-8d50-db9eeaafdd40.png)
 
-4. Click to "Bot".
+4. Click on "Bot".
 
 ![image](https://user-images.githubusercontent.com/65062119/178161856-016f88cf-f1b4-4054-a7db-68dc17d73bcf.png)
 
-5. Click to "Add Bot".
+5. Click on "Add Bot".
 
 ![image](https://user-images.githubusercontent.com/65062119/178161861-cf48d2de-c7e7-4426-b7cd-1a200478654e.png)
 
-6. Click to "Yes, do it!"
+6. Click on "Yes, do it!"
 
 ![image](https://user-images.githubusercontent.com/65062119/178161865-4f6f991b-e528-4563-8a21-42f5bfec4966.png)
 _Your bot is now created_
 
-7. Click to "OAuth2", then in the first section pick "bot" and in the second "Administrator".
+7. Click on "OAuth2", then in the first section pick "bot" and in the second "Administrator".
 
 ![image](https://user-images.githubusercontent.com/65062119/178161886-ed1c22b4-7620-4180-9ed1-54b32848ccaf.png)
 
@@ -39,8 +39,8 @@ _Your bot is now created_
 ![image](https://user-images.githubusercontent.com/65062119/178161978-ab354af0-1e70-4235-979f-9e500df545e8.png)
 
 11. Click on "Copy Token".
-12. Go to the Epic Chat settings.yml.
-13. Set the Enabled to "true" and replace the "BOT_TOKEN" in Token with your token, that you've copied.
+12. Go to the EpicChatPRO settings.yml.
+13. Set the Discord.Enabled to "true" and replace the "BOT_TOKEN" in Token with your token, that you've copied, step 8..
 
 ![image](https://user-images.githubusercontent.com/65062119/178162044-8953193d-cca9-44c1-af9c-8e59a5303998.png)
 
