@@ -17,6 +17,10 @@ If player is muted, his message won't be sent to the chat. Exact message is too 
 
 If player is not logged, his message won't be sent to the chat.
 
+> DiscordSRV
+
+This plugin is supported, see "Discord" section in the settings.yml, there is a comment for this specific plugin!
+
 ## Server Distribution
 
 > Paper
