@@ -21,6 +21,10 @@ If player is not logged, his message won't be sent to the chat.
 
 See <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Discord" target="_blank">Discord</a>.
 
+> ItemsAdder
+
+Use ItemsAdder to replace font images in the message.
+
 ## Server Distribution
 
 > Paper
