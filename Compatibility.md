@@ -19,7 +19,7 @@ If player is not logged, his message won't be sent to the chat.
 
 > DiscordSRV
 
-See <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Discord" target="_blank">Discord</a>.
+See <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Discord#DiscordSRV" target="_blank">Discord</a>.
 
 > ItemsAdder
 
