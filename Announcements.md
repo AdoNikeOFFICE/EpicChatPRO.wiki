@@ -34,12 +34,12 @@
 
 > Sound
 
-This is the sound played when announcement is sent. All sounds can be found [HERE](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html).
+This is the _Sound_ played when announcement is sent. All sounds can be found [HERE](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html).
 
 > Permission
 
-What's the permission to see this announcement? Set this to `none` to allow everyone to see this announcement. 
+This is the _Permission_ to see the announcement. Set this to `none` to allow everyone to see this announcement. 
 
 > Chat Message
 
-This is the message sent to the chat.
+This is the _Chat Message_ sent to the chat.
