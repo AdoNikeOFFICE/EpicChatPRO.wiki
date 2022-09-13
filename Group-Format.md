@@ -4,7 +4,8 @@
 
 ## Example Sections
 
-`  Group_Format:
+`  
+  Group_Format:
     - Name: "owner"
       Format: "&4Owner &f{player_name} &8• {message}"
       Message_Color: "&c"
