@@ -1,4 +1,4 @@
-![Wiki Configuration](https://user-images.githubusercontent.com/65062119/188272995-b11f4f3e-024b-4ad1-a90c-c107587222ae.png)
+![Wiki Structure](https://user-images.githubusercontent.com/65062119/189838927-9ff424a8-8e12-4230-9597-860a76f49f26.png)
 
 ## Folder Structure
 
