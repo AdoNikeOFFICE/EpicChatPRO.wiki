@@ -34,7 +34,7 @@
 
 > Sound
 
-This is the sound played when announcement is sent to the chat. All sounds can be found [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html](HERE).
+This is the sound played when announcement is sent to the chat. All sounds can be found [HERE](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html).
 
 > Permission
 
