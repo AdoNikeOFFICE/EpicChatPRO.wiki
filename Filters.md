@@ -20,3 +20,5 @@
 1. You can go to the Google and find some and then you can simply add it.
 2. Make your own Filter with my example:
 ![filter](https://user-images.githubusercontent.com/65062119/189843536-f683eeba-a1c1-4224-817e-0b89059aea4f.png)
+
+Each sections must start with \b( and end with ). Then you can simply start to typing your word, for example "stupid" and next to the each character you need to add `+(\W|\d|_)*`. It will look like this `\b(s+(\W|\d|_)*t+(\W|\d|_)*u+(\W|\d|_)*p+(\W|\d|_)*i+(\W|\d|_)*d+(\W|\d|_)*)`
