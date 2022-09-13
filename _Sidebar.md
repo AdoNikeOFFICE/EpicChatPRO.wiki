@@ -10,6 +10,11 @@ Basics
 Learn
 
  * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Group-Format">Group Format</a>
+ * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Announcements">Announcements</a>
+ * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Broadcasts">Broadcasts</a>
  * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Discord">Discord</a>
+ * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Filters">Filters</a>
+ * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Questions">Questions</a>
+
  * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Message-Types">Message Types</a>
  * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Placeholders">Placeholders</a>
