@@ -12,7 +12,8 @@
 
     - Name: "admin"
       Format: "{player_prefix}#F4F734{player_name} &8• {message}"
-      Message_Color: "#E2E2E2"`
+      Message_Color: "#E2E2E2"
+`
 
 ## Explanations
 
