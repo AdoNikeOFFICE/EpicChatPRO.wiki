@@ -4,16 +4,14 @@
 
 ## Example Sections
 
-`  
-  Group_Format:
-    - Name: "owner"
-      Format: "&4Owner &f{player_name} &8• {message}"
-      Message_Color: "&c"
+`  Group_Format:`
+    `- Name: "owner"`
+      `Format: "&4Owner &f{player_name} &8• {message}"`
+      `Message_Color: "&c"`
 
-    - Name: "admin"
-      Format: "{player_prefix}#F4F734{player_name} &8• {message}"
-      Message_Color: "#E2E2E2"
-`
+    `- Name: "admin"`
+      `Format: "{player_prefix}#F4F734{player_name} &8• {message}"`
+      `Message_Color: "#E2E2E2"`
 
 ## Explanations
 
