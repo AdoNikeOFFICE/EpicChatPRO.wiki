@@ -56,10 +56,10 @@ Pay attention for the specific Placeholder sections, example for Player you need
 
 > {epicchatpro_question_answers_(playerName)} - Questions answered by the specified player (For example: {epicchatpro_question_answers_AdoNikeOFFICE}).
 
-> {epicchatpro_question_answers} - Questions answered by player.
+> {epicchatpro_question_answers} - Questions answered for the player.
 
 ### Tag System
 
 > {epicchatpro_tag_(playerName)} - Tag for the specified player (For example: {epicchatpro_tag_AdoNikeOFFICE}).
 
-> {epicchatpro_tag} - Player Tag.
+> {epicchatpro_tag} - Tag for the player.
