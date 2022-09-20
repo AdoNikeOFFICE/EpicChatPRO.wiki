@@ -51,3 +51,15 @@ Pay attention for the specific Placeholder sections, example for Player you need
 > {country_name} - The country name of the player country.
 
 > {region_name} - The region name of the player country.
+
+### Question System
+
+> {epicchatpro_question_answers_(playerName)} - Questions answered by the specified player (For example: {epicchatpro_question_answers_AdoNikeOFFICE}).
+
+> {epicchatpro_question_answers} - Questions answered by player.
+
+### Tag System
+
+> {epicchatpro_tag_(playerName)} - Tag for the specified player (For example: {epicchatpro_tag_AdoNikeOFFICE}).
+
+> {epicchatpro_tag} - Player Tag.
