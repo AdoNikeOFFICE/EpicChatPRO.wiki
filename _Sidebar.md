@@ -15,5 +15,7 @@ Learn
  * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Discord">Discord</a>
  * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Filters">Filters</a>
  * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Questions">Questions</a>
+ * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Tab-Complete">Tab Complete</a>
+ * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Tag">Tag</a>
  * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Message-Types">Message Types</a>
  * <a href="https://github.com/AdoNikeOFFICE/EpicChatPRO/wiki/Placeholders">Placeholders</a>
