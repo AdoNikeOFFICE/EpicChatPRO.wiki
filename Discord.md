@@ -56,3 +56,7 @@ _Your bot is now created_
 ![image](https://user-images.githubusercontent.com/65062119/178162070-cd3113ce-f4b8-43eb-b46a-4897e3a0fd85.png)
 
 16. Restart the server.
+
+## DiscordSRV
+
+If you want to use DiscordSRV instead of our system, keep Discord section -> Enabled: false. Fill out the DiscordSRV_Channel_ID with your Channel_ID where you want to send the message and configure the Discord_Format in this section too.
