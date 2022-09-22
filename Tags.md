@@ -1,4 +1,4 @@
-![Wiki Tag](https://user-images.githubusercontent.com/65062119/191216452-c7f9bc41-ebfa-4ae5-b7a8-77c638f7bc67.png)
+![Wiki Tags](https://user-images.githubusercontent.com/65062119/191671660-d996b0ec-5366-4c8c-a73d-0633ccab7625.png)
 
 ## Example Sections
 
