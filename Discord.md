@@ -56,8 +56,3 @@ _Your bot is now created_
 ![image](https://user-images.githubusercontent.com/65062119/178162070-cd3113ce-f4b8-43eb-b46a-4897e3a0fd85.png)
 
 16. Restart the server.
-
-
-## DiscordSRV
-
-This plugin is supported, see "Discord" section in the settings.yml, there is a comment for this specific plugin!
