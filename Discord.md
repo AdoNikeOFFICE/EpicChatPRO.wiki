@@ -59,4 +59,4 @@ _Your bot is now created_
 
 ## DiscordSRV
 
-If you want to use DiscordSRV instead of our system, keep Discord section -> Enabled: false. Fill out the DiscordSRV_Channel_ID with your Channel_ID where you want to send the message and configure the Discord_Format in this section too.
+If you want to use DiscordSRV instead of our system, keep Discord section -> Enabled: false. Fill out the DiscordSRV_Channel_ID with your Channel_ID where you want to send the message and you can also configure the Discord_Format in this section, so what message will be sent to the Discord.
